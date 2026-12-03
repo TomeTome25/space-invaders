@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.13.0",
+    "inputValues": {
+        "kotlinVersion": "2.4.20"
+    },
+    "inputFiles": [
+        "C:\\Users\\JT\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\github\\palex65\\CanvasLib-jvm\\1.0.2\\CanvasLib-jvm-1.0.2.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\JT\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\github\\palex65\\CanvasLib-jvm\\1.0.2\\CanvasLib-jvm-1.0.2.jar": "size 25718 mtime 2026-10-31T10:46:49.0647313Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\ic-cache\\classpath-snapshots\\CanvasLib-jvm-1.0.2.jar-fad8af004de4b793f925026179cbec8900a3d5f13996527b8d5039513adffdaa.abi"
+    ],
+    "outputFilesState": {
+        "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\ic-cache\\classpath-snapshots\\CanvasLib-jvm-1.0.2.jar-fad8af004de4b793f925026179cbec8900a3d5f13996527b8d5039513adffdaa.abi": "size 1966 mtime 2026-11-15T16:51:21.7715895Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

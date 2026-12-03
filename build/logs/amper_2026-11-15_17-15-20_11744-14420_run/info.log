@@ -1,0 +1,6 @@
+Kotlin Toolchain version 0.13.0 (abc7a5f, 2026-10-01)
+running on Windows 10 10.0 jvm arch amd64
+
+00:02.928 INFO  :space_invaders:compileJvm Slf4jExtensionsKt         Compiling module 'space_invaders' for platform 'jvm'...
+00:04.659 INFO  :space_invaders:compileJvm KotlinBuildToolsApiKt     Non-incremental compilation will be performed: Unknown inputs changes
+00:11.191 INFO  :space_invaders:compileJvm MessagesKt                Compilation successful for 'space_invaders' [jvm]

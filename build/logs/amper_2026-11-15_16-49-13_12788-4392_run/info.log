@@ -1,0 +1,55 @@
+Kotlin Toolchain version 0.13.0 (abc7a5f, 2026-10-01)
+running on Windows 10 10.0 jvm arch amd64
+
+00:03.353 INFO  :space_invaders:compileJvm Slf4jExtensionsKt         Compiling module 'space_invaders' for platform 'jvm'...
+00:09.245 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:1:8: Unresolved reference 'pt'.
+00:09.246 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:1:8: Unresolved reference 'pt'.
+00:09.253 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:4:23: Unresolved reference 'Canvas'.
+00:09.253 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:4:23: Unresolved reference 'Canvas'.
+00:09.258 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:5:11: Unresolved reference 'erase'.
+00:09.258 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:5:11: Unresolved reference 'erase'.
+00:09.265 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:6:11: Unresolved reference 'drawRect'.
+00:09.267 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:6:11: Unresolved reference 'drawRect'.
+00:09.293 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:6:84: Unresolved reference 'GREEN'.
+00:09.294 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:6:84: Unresolved reference 'GREEN'.
+00:09.298 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:7:11: Unresolved reference 'drawRect'.
+00:09.298 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:7:11: Unresolved reference 'drawRect'.
+00:09.302 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:7:81: Unresolved reference 'YELLOW'.
+00:09.302 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:7:81: Unresolved reference 'YELLOW'.
+00:09.308 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:11:15: Unresolved reference 'drawRect'.
+00:09.308 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:11:15: Unresolved reference 'drawRect'.
+00:09.323 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:11:83: Unresolved reference 'WHITE'.
+00:09.323 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:11:83: Unresolved reference 'WHITE'.
+00:09.333 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:15:15: Unresolved reference 'drawRect'.
+00:09.334 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:15:15: Unresolved reference 'drawRect'.
+00:09.339 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:15:73: Unresolved reference 'RED'.
+00:09.340 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:15:73: Unresolved reference 'RED'.
+00:09.342 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:19:15: Unresolved reference 'drawText'.
+00:09.343 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:19:15: Unresolved reference 'drawText'.
+00:09.346 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:19:47: Unresolved reference 'RED'.
+00:09.346 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:19:47: Unresolved reference 'RED'.
+00:09.349 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:64:5: Unresolved reference 'onStart'.
+00:09.349 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:64:5: Unresolved reference 'onStart'.
+00:09.352 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:66:21: Unresolved reference 'Canvas'.
+00:09.352 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:66:21: Unresolved reference 'Canvas'.
+00:09.355 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:66:38: Unresolved reference 'BLACK'.
+00:09.355 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:66:38: Unresolved reference 'BLACK'.
+00:09.358 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:72:29: Cannot infer type for value parameter 'mouse'. Specify it explicitly.
+00:09.358 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:72:29: Cannot infer type for value parameter 'mouse'. Specify it explicitly.
+00:09.361 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:73:28: Return type mismatch: expected '??? (Unknown type for value parameter it)', actual 'Unit'.
+00:09.362 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:73:28: Return type mismatch: expected '??? (Unknown type for value parameter it)', actual 'Unit'.
+00:09.364 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:77:27: Unresolved reference 'x'.
+00:09.364 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:77:27: Unresolved reference 'x'.
+00:09.367 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:78:32: Unresolved reference 'x'.
+00:09.367 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:78:32: Unresolved reference 'x'.
+00:09.370 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:79:29: Unresolved reference 'x'.
+00:09.371 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:79:29: Unresolved reference 'x'.
+00:09.374 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:98:30: Cannot infer type for value parameter 'key'. Specify it explicitly.
+00:09.374 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:98:30: Cannot infer type for value parameter 'key'. Specify it explicitly.
+00:09.377 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:99:28: Return type mismatch: expected '??? (Unknown type for value parameter it)', actual 'Unit'.
+00:09.377 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:99:28: Return type mismatch: expected '??? (Unknown type for value parameter it)', actual 'Unit'.
+00:09.381 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:101:46: Unresolved reference 'char'.
+00:09.382 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:101:46: Unresolved reference 'char'.
+00:09.384 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:176:5: Unresolved reference 'onFinish'.
+00:09.385 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:176:5: Unresolved reference 'onFinish'.
+00:09.586 ERROR                           MainKt                    Task ':space_invaders:compileJvm' failed: Kotlin compilation failed with 25 errors (see above)

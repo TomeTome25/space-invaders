@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.13.0",
+    "inputValues": {
+        "kotlinVersion": "2.4.20"
+    },
+    "inputFiles": [
+        "C:\\Users\\JT\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\13.0\\annotations-13.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\JT\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\13.0\\annotations-13.0.jar": "size 17536 mtime 2026-10-31T10:46:02.9813377Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\ic-cache\\classpath-snapshots\\annotations-13.0.jar-8744208eea069cdc837a65971ca5bc1e8801067a2b624f966099040bd79b99c6.abi"
+    ],
+    "outputFilesState": {
+        "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\ic-cache\\classpath-snapshots\\annotations-13.0.jar-8744208eea069cdc837a65971ca5bc1e8801067a2b624f966099040bd79b99c6.abi": "size 10404 mtime 2026-11-15T16:47:48.7932956Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

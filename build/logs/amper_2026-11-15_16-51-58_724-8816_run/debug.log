@@ -1,0 +1,18 @@
+Kotlin Toolchain version 0.13.0 (abc7a5f, 2026-10-01)
+running on Windows 10 10.0 jvm arch amd64
+
+00:02.181 DEBUG                           MockProjectInitializer$DebugLogger Loaded text for file C:\ISELPROJECTS\PG\trab2_fa\space_invaders\module.yaml
+00:02.634 DEBUG :space_invaders:resolveDependenciesJvm ResolveExternalDependenciesTask$Companion resolve dependencies space_invaders -- main -- io.github.palex65:CanvasLib-jvm:1.0.2 org.jetbrains.kotlin:kotlin-stdlib:2.4.20 -- resolvePlatform=jvm nativeTarget=null wasmTarget=null
+00:02.681 DEBUG :space_invaders:resolveDependenciesJvm IncrementalCache          [inc] 'space_invaders:jvm:main' is up-to-date according to state file at 'C:\ISELPROJECTS\PG\trab2_fa\space_invaders\build\incremental.state\space_invaders_jvm_main-d85e1642fa'
+00:02.766 DEBUG :space_invaders:resolveDependenciesJvm ResolveExternalDependenciesTask$Companion resolve dependencies space_invaders -- main -- io.github.palex65:CanvasLib-jvm:1.0.2 org.jetbrains.kotlin:kotlin-stdlib:2.4.20 -- resolvePlatform=JVM nativeTarget=null
+wasmTarget=null
+https://repo1.maven.org/maven2 https://maven.google.com resolved to:
+  .m2.cache\io\github\palex65\CanvasLib-jvm\1.0.2\CanvasLib-jvm-1.0.2.jar
+  .m2.cache\org\jetbrains\kotlin\kotlin-stdlib\2.4.20\kotlin-stdlib-2.4.20.jar
+  .m2.cache\org\jetbrains\kotlin\kotlin-stdlib-jdk8\1.8.0\kotlin-stdlib-jdk8-1.8.0.jar
+  .m2.cache\org\jetbrains\annotations\13.0\annotations-13.0.jar
+  .m2.cache\org\jetbrains\kotlin\kotlin-stdlib-jdk7\1.8.0\kotlin-stdlib-jdk7-1.8.0.jar
+00:02.770 DEBUG :space_invaders:compileJvm JvmCompileTask            compile space_invaders -- main
+00:02.822 DEBUG :space_invaders:compileJvm IncrementalCache          [inc] ':space_invaders:compileJvm' is up-to-date according to state file at 'C:\ISELPROJECTS\PG\trab2_fa\space_invaders\build\incremental.state\_space_invaders_compileJvm-28978128e9'
+00:02.843 DEBUG :space_invaders:jarJvm    IncrementalCache          [inc] ':space_invaders:jarJvm' is up-to-date according to state file at 'C:\ISELPROJECTS\PG\trab2_fa\space_invaders\build\incremental.state\_space_invaders_jarJvm-fd02f98fcb'
+00:02.857 DEBUG :space_invaders:runJvm    ProcessRunner             [cmd] 'C:\Program Files\Amazon Corretto\jdk25.0.4_8\bin\java.exe' @C:\ISELPROJECTS\PG\trab2_fa\space_invaders\build\temp\java-args-1931331024406426073.txt

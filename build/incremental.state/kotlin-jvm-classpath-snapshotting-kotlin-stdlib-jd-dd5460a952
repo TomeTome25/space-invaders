@@ -1,0 +1,21 @@
+{
+    "codeVersion": "0.13.0",
+    "inputValues": {
+        "kotlinVersion": "2.4.20"
+    },
+    "inputFiles": [
+        "C:\\Users\\JT\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib-jdk7\\1.8.0\\kotlin-stdlib-jdk7-1.8.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\JT\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib-jdk7\\1.8.0\\kotlin-stdlib-jdk7-1.8.0.jar": "size 963 mtime 2026-10-31T10:46:49.6470526Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\ic-cache\\classpath-snapshots\\kotlin-stdlib-jdk7-1.8.0.jar-0e5ced0df3b33591784a927f7096546e4f93cfa6d8030fd9ae04fb1539488960.abi"
+    ],
+    "outputFilesState": {
+        "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\ic-cache\\classpath-snapshots\\kotlin-stdlib-jdk7-1.8.0.jar-0e5ced0df3b33591784a927f7096546e4f93cfa6d8030fd9ae04fb1539488960.abi": "size 4 mtime 2026-11-15T16:51:20.2665562Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

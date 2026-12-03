@@ -1,0 +1,9 @@
+Kotlin Toolchain version 0.13.0 (abc7a5f, 2026-10-01)
+running on Windows 10 10.0 jvm arch amd64
+
+00:03.807 INFO  :space_invaders:compileJvm Slf4jExtensionsKt         Compiling module 'space_invaders' for platform 'jvm'...
+00:09.880 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:75:13: Syntax error: Expecting an expression.
+00:09.882 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:75:13: Syntax error: Expecting an expression.
+00:09.887 ERROR :space_invaders:compileJvm LoggingProblemReporter    C:\ISELPROJECTS\PG\trab2_fa\space_invaders\src\Main.kt:113:13: Syntax error: Expecting an expression.
+00:09.896 ERROR :space_invaders:compileJvm KotlinBuildToolsApiKt     C:/ISELPROJECTS/PG/trab2_fa/space_invaders/src/Main.kt:113:13: Syntax error: Expecting an expression.
+00:09.969 ERROR                           MainKt                    Task ':space_invaders:compileJvm' failed: Kotlin compilation failed with 2 errors (see above)
