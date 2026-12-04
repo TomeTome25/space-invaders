@@ -3,8 +3,10 @@ import pt.isel.canvas.*
 //Atualiza o estado do jogo, ou seja, faz um novo 'render'
 fun renderGame(arena: Canvas, game: Game) {
     arena.erase()
-    arena.drawRect(game.ship.x - 25, 450, 50, 10, GREEN)
-    arena.drawRect(game.ship.x - 2, 445, 4, 5, YELLOW)
+    drawAllAliens(arena, game.aliens)
+    //arena.drawRect(game.ship.x - 25, 450, 50, 10, GREEN)
+    //arena.drawRect(game.ship.x - 2, 445, 4, 5, YELLOW)
+    arena.drawImage("spaceship.png", game.ship.x - 25, 450, 50, 30)
 
     val shot = game.shipShot
     if (shot != null) {
@@ -57,6 +59,19 @@ fun shipCollision(ship: SpaceShip, alienShot: Shot): Boolean {
             shipBottom >= alienShotTop
 }
 
+fun alienCollision(alien: Alien, shipShot: Shot): Boolean {
+
+    val shipShotLeft = shipShot.x - 2
+    val shipShotRight = shipShot.x + 2
+    val shipShotTop = shipShot.y
+    val shipShotBottom = shipShot.y + 7
+
+    if (shipShotRight >= alien.x && shipShotLeft <= alien.x + 56 && shipShotBottom >= alien.y && shipShotTop <= alien.y + 50) {
+        return true
+
+    }
+    return false
+}
 
 fun main() {
     print("Jogo a carregar...")
@@ -118,6 +133,22 @@ fun main() {
                     } else game = game.copy(shipShot = Shot(shot.x, nextY, shot.speed))
                 }
 
+                // Colisão do disparo da nave com os aliens
+                val shipShot = game.shipShot
+
+                if (shipShot != null) {
+                    val remainingAliens = game.aliens.filter { alien ->
+                        !alienCollision(alien, shipShot)
+                    }
+
+                    if (remainingAliens.size < game.aliens.size) {
+                        game = game.copy(
+                            aliens = remainingAliens,
+                            shipShot = null
+                        )
+                    }
+                }
+
 
                 //Disparo das naves Aliens
                 game = game.copy(alienShots = game.alienShots.map { alienShot ->
@@ -173,5 +204,5 @@ fun main() {
         }
     }
 
-
 }
+
