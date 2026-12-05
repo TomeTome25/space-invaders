@@ -15,10 +15,11 @@
         "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\artifacts\\CompiledJvmArtifact\\space_invadersjvm\\kotlin-output\\AlienKt.class": "size 5175 mtime 2026-12-04T00:00:05.4825763Z",
         "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\artifacts\\CompiledJvmArtifact\\space_invadersjvm\\kotlin-output\\AlienType.class": "size 1674 mtime 2026-12-04T00:00:05.4715127Z",
         "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\artifacts\\CompiledJvmArtifact\\space_invadersjvm\\kotlin-output\\Area.class": "size 2240 mtime 2026-12-04T00:00:05.4885614Z",
-        "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\artifacts\\CompiledJvmArtifact\\space_invadersjvm\\kotlin-output\\Game.class": "size 4930 mtime 2026-12-04T00:00:05.4905585Z",
-        "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\artifacts\\CompiledJvmArtifact\\space_invadersjvm\\kotlin-output\\GameKt.class": "size 825 mtime 2026-12-04T00:00:05.4925497Z",
-        "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\artifacts\\CompiledJvmArtifact\\space_invadersjvm\\kotlin-output\\META-INF\\space_invaders.kotlin_module": "size 53 mtime 2026-12-04T00:00:05.5005281Z",
-        "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\artifacts\\CompiledJvmArtifact\\space_invadersjvm\\kotlin-output\\MainKt.class": "size 11260 mtime 2026-12-04T00:00:05.4955408Z",
+        "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\artifacts\\CompiledJvmArtifact\\space_invadersjvm\\kotlin-output\\Game.class": "size 5292 mtime 2026-12-05T10:12:00.6704397Z",
+        "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\artifacts\\CompiledJvmArtifact\\space_invadersjvm\\kotlin-output\\GameKt.class": "size 831 mtime 2026-12-05T10:12:00.6714366Z",
+        "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\artifacts\\CompiledJvmArtifact\\space_invadersjvm\\kotlin-output\\META-INF\\space_invaders.kotlin_module": "size 53 mtime 2026-12-05T10:33:19.0462706Z",
+        "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\artifacts\\CompiledJvmArtifact\\space_invadersjvm\\kotlin-output\\MainKt$WhenMappings.class": "size 686 mtime 2026-12-05T10:33:19.0452728Z",
+        "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\artifacts\\CompiledJvmArtifact\\space_invadersjvm\\kotlin-output\\MainKt.class": "size 13655 mtime 2026-12-05T10:33:19.0452728Z",
         "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\artifacts\\CompiledJvmArtifact\\space_invadersjvm\\kotlin-output\\Shot.class": "size 2519 mtime 2026-12-04T00:00:05.4975415Z",
         "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\artifacts\\CompiledJvmArtifact\\space_invadersjvm\\kotlin-output\\SpaceShip.class": "size 1936 mtime 2026-12-04T00:00:05.4985337Z",
         "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\artifacts\\CompiledJvmArtifact\\space_invadersjvm\\resources-output\\invaders.png": "size 2759 mtime 2026-12-03T23:00:26.7450489Z",
@@ -29,7 +30,7 @@
         "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\tasks\\_space_invaders_jarJvm\\space_invaders-jvm.jar"
     ],
     "outputFilesState": {
-        "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\tasks\\_space_invaders_jarJvm\\space_invaders-jvm.jar": "size 21565 mtime 2026-12-04T00:00:06.3582836Z"
+        "C:\\ISELPROJECTS\\PG\\trab2_fa\\space_invaders\\build\\tasks\\_space_invaders_jarJvm\\space_invaders-jvm.jar": "size 23401 mtime 2026-12-05T10:33:19.4521855Z"
     },
     "excludedOutputFiles": [],
     "dynamicInputs": {}

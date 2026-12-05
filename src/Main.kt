@@ -7,6 +7,7 @@ fun renderGame(arena: Canvas, game: Game) {
     //arena.drawRect(game.ship.x - 25, 450, 50, 10, GREEN)
     //arena.drawRect(game.ship.x - 2, 445, 4, 5, YELLOW)
     arena.drawImage("spaceship.png", game.ship.x - 25, 450, 50, 30)
+    arena.drawText(10, 480, game.score.toString(), WHITE)
 
     val shot = game.shipShot
     if (shot != null) {
@@ -17,8 +18,10 @@ fun renderGame(arena: Canvas, game: Game) {
         arena.drawRect(i.x - 2, i.y, 4, 7, RED)
     }
 
-    if (game.over) {
+    if (game.over && !game.aliens.isEmpty()) {
         arena.drawText(220, 250, "GAME OVER", RED, 40)
+    }else if (game.over && game.aliens.isEmpty()) {
+        arena.drawText(220, 250, "YOU WIN!", GREEN, 40)
     }
 }
 
@@ -71,6 +74,14 @@ fun alienCollision(alien: Alien, shipShot: Shot): Boolean {
 
     }
     return false
+}
+
+fun alienPoints(alien : Alien): Int {
+    return when (alien.type) {
+        AlienType.SQUID -> 30
+        AlienType.CRAB -> 20
+        AlienType.OCTOPUS -> 10
+    }
 }
 
 fun main() {
@@ -141,10 +152,18 @@ fun main() {
                         !alienCollision(alien, shipShot)
                     }
 
+                    val hitAliens = game.aliens.filter { alien ->
+                        alienCollision(alien, shipShot)
+                    }
+                    val pointsEarned = hitAliens.map { alien ->
+                        alienPoints(alien)
+                    }.sum()
+
                     if (remainingAliens.size < game.aliens.size) {
                         game = game.copy(
                             aliens = remainingAliens,
-                            shipShot = null
+                            shipShot = null,
+                            score = game.score + pointsEarned
                         )
                     }
                 }
@@ -168,10 +187,14 @@ fun main() {
                     game = game.copy(alienShots = game.alienShots.filter { alienShot ->
                         !shotCollision(currentShot, alienShot)
                     }
+
                     )
 
                     if (game.alienShots.size < currentAlienShot) {
-                        game = game.copy(shipShot = null)
+                        game = game.copy(
+                            shipShot = null,
+                            score = game.score + (currentAlienShot - game.alienShots.size)
+                        )
                     }
                 }
 
@@ -183,6 +206,15 @@ fun main() {
                     }
                 }
 
+                if (game.aliens.isEmpty()) {
+                    game = game.copy(over = true)
+                }
+
+                if (game.aliens.any { alien ->
+                        alien.y + 50 >= 450
+                    }) {
+                    game = game.copy(over = true)
+                }
                 renderGame(arena, game)
             }
         }

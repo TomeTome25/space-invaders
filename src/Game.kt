@@ -5,7 +5,8 @@ data class Game(
     val shipShot: Shot?,
     val ship: SpaceShip,
     val over: Boolean,
-    val aliens: List<Alien>
+    val aliens: List<Alien>,
+    val score: Int
 )
 
 fun startGame(): Game {
@@ -15,6 +16,7 @@ fun startGame(): Game {
         shipShot = null,
         over = false,
         alienShots = listOf(),
-        aliens = createAliens()
+        aliens = createAliens(),
+        score = 0
     )
 }
